@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f7fafc;
+    color: #1a202c;
+}
+
+header {
+    background: #1a365d;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.layout {
+    display: block;
+}
+
+.layout .panel {
+    border: 1px solid #cbd5e0;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    background: #fff;
+}
+
+.layout .panel:hover {
+    background: #ebf8ff;
+}
+
+footer {
+    background: #2d3748;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}

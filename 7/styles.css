@@ -1,0 +1,29 @@
+h1, h2 {
+    text-align: center;
+}
+
+.news {
+    display: grid;
+    gap: 16px;
+}
+
+@media (min-width: 700px) {
+    .news {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f7fafc;
+    color: #1a202c;
+}
+
+article {
+    background: #fff;
+    border: 2px solid #2b6cb0;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    border-radius: 8px;
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Registration form + data table</title>
+    </head>
+    <body>
+        <h1 align="center">Club Schedule</h1>
+
+
+
+        <div style="display: flex; gap: 20px; align-items: flex-start;">
+
+            <table border="1" width="450" bgcolor="black">
+                <caption>Club Schedule for Bachelors</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" width="150" bgcolor="blue"><h3>Day</h3></th>
+                        <th scope="col" width="150" bgcolor="blue"><h3>Time</h3></th>
+                        <th scope="col" width="150" bgcolor="blue"><h3>Room</h3></th>
+                    </tr>
+                </thead>
+                <tbody bgcolor="lightblue" align="center">
+                    <tr><td>Monday</td><td>14:00</td><td>GUK714</td></tr>
+                    <tr><td>Wednesday</td><td>14:00</td><td>GUK714</td></tr>
+                    <tr><td>Friday</td><td>14:00</td><td>GUK714</td></tr>
+                </tbody>
+            </table>
+
+            <table border="1" width="450" bgcolor="black">
+                <caption>Club Schedule for Masters</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" width="150" bgcolor="yellow"><h3>Day</h3></th>
+                        <th scope="col" width="150" bgcolor="yellow"><h3>Time</h3></th>
+                        <th scope="col" width="150" bgcolor="yellow"><h3>Room</h3></th>
+                    </tr>
+                </thead>
+                <tbody bgcolor="lightyellow" align="center">
+                    <tr><td>Monday</td><td>16:00</td><td>GUK714</td></tr>
+                    <tr><td>Wednesday</td><td>16:00</td><td>GUK714</td></tr>
+                    <tr><td>Friday</td><td>16:00</td><td>GUK714</td></tr>
+                </tbody>
+            </table>
+
+            <table border="1" width="450" bgcolor="black">
+                <caption>Club Schedule for PhDs</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" width="150" bgcolor="green"><h3>Day</h3></th>
+                        <th scope="col" width="150" bgcolor="green"><h3>Time</h3></th>
+                        <th scope="col" width="150" bgcolor="green"><h3>Room</h3></th>
+                    </tr>
+                </thead>
+                <tbody bgcolor="lightgreen" align="center">
+                    <tr><td>Monday</td><td>10:00</td><td>GUK714</td></tr>
+                    <tr><td>Wednesday</td><td>10:00</td><td>GUK714</td></tr>
+                    <tr><td>Friday</td><td>10:00</td><td>GUK714</td></tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <div style="display: flex; gap: 20px; align-items: flex-start;"></div>
+            <fieldset>
+                <legend><h2>Year of study</h2></legend>
+                <label><input type="radio" name="year" value="1" required />Bachelor 1</label>
+                <label><input type="radio" name="year" value="2" required />Bachelor 2</label>
+                <label><input type="radio" name="year" value="3" required />Bachelor 3</label>
+                <label><input type="radio" name="year" value="4" required />Bachelor 4</label>
+                <label><input type="radio" name="year" value="5" required />Bachelor 5</label>
+            </fieldset>
+            <fieldset>
+                <label><input type="radio" name="year" value="6" required />Master 1</label>
+                <label><input type="radio" name="year" value="7" required />Master 2</label>
+            </fieldset>
+            <fieldset>
+                <label><input type="radio" name="year" value="8" required />PhD 1</label>
+                <label><input type="radio" name="year" value="9" required />PhD 2</label>
+                <label><input type="radio" name="year" value="10" required />PhD 3</label>
+            </fieldset>
+
+        </div>
+        <p>
+        <label for="track">Track</label>
+        <select id="track" name="track">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="php">PHP</option>
+            <option value="python">Python</option>
+        </select>
+        </p>
+
+
+
+        <h2>Contact form</h2>
+        <form method="post" action="#">
+        <p>
+            <label for="name">Name</label><br />
+            <input id="name" name="name" type="text" required />
+        </p>
+        <p>
+            <label for="email">Email</label><br />
+            <input id="email" name="email" type="email" required />
+        </p>
+        <p>
+            <label for="msg">Message</label><br />
+            <textarea id="msg" name="msg" rows="4" cols="40"></textarea>
+        </p>
+
+        <p>
+        <label><input type="checkbox" name="agree" required /> I agree to the collection of personal data.</label>
+        </p>
+
+        <button type="submit">Send</button>
+        </form>
+    </body>        
+</html>
