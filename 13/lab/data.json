@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "title": "Latte",
+        "blurb": "A rich and creamy coffee with steamed milk."
+    },
+    {
+        "id": 2,
+        "title": "Americano",
+        "blurb": "A strong black coffee with hot water."
+    },
+    {
+        "id": 3,
+        "title": "Cappuccino",
+        "blurb": "A balanced mix of espresso, steamed milk, and foam."
+    }
+]

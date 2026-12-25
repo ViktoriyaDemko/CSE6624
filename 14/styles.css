@@ -1,0 +1,64 @@
+body {
+    font-family: ComicSans, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    background-color: brown;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: ComicSans, sans-serif;
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: ComicSans, sans-serif;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #dd6b20;
+    outline-offset: 2px;
+    font-family: ComicSans, sans-serif;
+}
