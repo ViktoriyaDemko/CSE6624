@@ -1,0 +1,13 @@
+.promo-carousel { 
+    max-width: 1000px; 
+    margin: 0 auto; 
+}
+.promo-carousel img { 
+    max-width: 100%; 
+    height: auto; 
+}
+.promo-carousel .carousel-control-prev-icon,  .promo-carousel .carousel-control-next-icon { 
+    background-color: var(--dark); 
+    background-size: 60%; 
+    border-radius: 50%; 
+}

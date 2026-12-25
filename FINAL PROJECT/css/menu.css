@@ -1,0 +1,66 @@
+.filter-area {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    padding: 25px;
+    border-radius: 16px;
+}
+.product-card { 
+    height: 100%; 
+    overflow: hidden; 
+}
+.product-photo {
+    display: block;
+    width: 100%;
+    height: 230px;
+    padding: 5px;
+    object-fit: contain;
+    background: var(--white);
+}
+.product-info { 
+    padding: 25px; 
+}
+.product-info p { 
+    min-height: 48px; 
+}
+.product-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+.product-bottom strong { 
+    color: var(--primary); 
+    font-size: 1.1rem; 
+}
+.empty-message {
+    padding: 30px;
+    text-align: center;
+    color: var(--primary);
+    font-weight: 700;
+}
+.product-info h3 { 
+    font-size: 1.3rem; 
+}
+@media (min-width: 401px) {
+    .product-bottom { 
+        flex-direction: row; 
+        align-items: center; 
+    }
+}
+.success-message { 
+    color: var(--success); 
+    font-weight: 700; 
+}
+.form-control { 
+    padding: 11px 13px; 
+    border: 1px solid hsl(var(--hue), 15%, 55%); 
+    border-radius: 10px; 
+}
+.form-control:focus { 
+    border-color: var(--primary); 
+    box-shadow: 0 0 0 0.2rem rgba(90, 64, 51, 0.2); 
+}
+.form-control[aria-invalid="true"] { 
+    border-color: var(--error); 
+}

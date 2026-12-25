@@ -1,0 +1,250 @@
+/* 1. THEME */
+:root {
+    --hue: 21;
+    --accent-hue: calc(var(--hue) + 44);   /* 40 + L, where L = 4 (letter D) */
+    --primary: hsl(var(--hue), 28%, 28%);
+    --accent: #B89F8A;
+    --accent-dark: hsl(var(--accent-hue), 45%, 28%);
+    --cream: hsl(var(--hue), 30%, 95%);
+    --light: hsl(var(--hue), 30%, 90%);
+    --dark: hsl(var(--hue), 38%, 15%);
+    --muted: hsl(var(--hue), 18%, 34%);
+    --white: #FFF;
+    --error: #A32929;
+    --success: #28633C;
+    --font-main: 'EB Garamond', Garamond, 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --bs-body-font-family: var(--font-main);
+    --shadow: 0 8px 24px rgba(55, 35, 25, 0.1);
+}
+
+
+/* 2. BASIC ELEMENTS */
+body {
+    background: var(--cream);
+    color: var(--dark);
+    font-size: 1.2rem;
+    line-height: 1.65;
+}
+h1, h2, h3 { 
+    color: var(--primary); 
+    font-weight: 700; 
+}
+button, input, select, textarea, .btn, .form-control, .form-select, .nav-link, .navbar-brand { 
+    font-family: var(--font-main); 
+}
+.btn, .form-control, .form-select, .nav-link { 
+    font-size: 1.1rem; 
+}
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { 
+    outline: 3px solid var(--accent-dark); 
+    outline-offset: 3px; 
+}
+.skip-link:focus {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    z-index: 2000;
+    background: var(--white);
+    padding: 4px 7px;
+    border-radius: 8px;
+}
+
+
+/* 3. HEADER */
+.navbar, .site-footer { 
+    background: var(--primary); 
+}
+.navbar { 
+    padding: 1px 0; 
+}
+.site-title { 
+    font-size: 1rem; 
+    line-height: 1; 
+}
+.navbar-brand {
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 700;
+    gap: 5px !important;
+}
+.site-title .navbar-brand { 
+    margin-right: 0; 
+}
+.navbar-brand:hover, .navbar-brand:focus { 
+    color: var(--light); 
+}
+.nav-link { 
+    color: var(--cream); 
+    margin-left: 5px; 
+}
+.nav-link:hover, .nav-link:focus, .nav-link.active { 
+    color: var(--white); 
+    text-decoration: underline; 
+    text-underline-offset: 5px; 
+}
+.navbar .nav-link:focus-visible, .navbar-brand:focus-visible { 
+    outline-color: var(--white); 
+}
+
+
+/* 4. LOGO */
+.cart-count {
+    display: inline-block;
+    min-width: 22px;
+    padding: 1px 7px;
+    border-radius: 20px;
+    background: var(--accent);
+    color: var(--dark);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-align: center;
+}
+.coffee-logo {
+    display: flex;
+    align-items: center;
+    width: 150px;
+    height: 70px;
+    transform: scale(0.3);
+    transform-origin: left center;
+    margin-right: -65px;
+}
+.cup {
+    position: relative;
+    z-index: 2;
+    width: 100px;
+    height: 80px;
+    background: var(--accent);
+    border: 4px solid var(--primary);
+    border-radius: 10px 10px 30px 30px;
+}
+.coffee { 
+    height: 15px; 
+    background: var(--primary); 
+}
+.heart {
+    margin-top: 15px;
+    font-size: 30px;
+    text-align: center;
+    color: var(--primary);
+}
+.handle {
+    width: 30px;
+    height: 40px;
+    margin-left: -5px;
+    border: 8px solid var(--accent);
+    border-radius: 50%;
+}
+
+
+/* 5. FOOTER */
+.site-footer { 
+    color: var(--cream); 
+    padding: 10px 0; 
+    text-align: center; 
+}
+.site-footer p { 
+    margin-bottom: 8px; 
+    overflow-wrap: anywhere; 
+}
+.footer-chain { 
+    display: grid; 
+    gap: 10px; 
+    padding: 0 5px; 
+}
+
+
+/* 6. TEXT AND LAYOUT */
+.section-space { 
+    padding-block: 10px; 
+}
+.section-heading { 
+    max-width: 700px; 
+    margin: 0 auto; 
+}
+.page-heading { 
+    max-width: 700px; 
+    margin: 0 auto 10px; 
+    text-align: center; 
+}
+.section-heading h2, .page-heading h1 { 
+    font-size: clamp(2rem, 4vw, 3rem); 
+}
+.page-heading p:last-child, .feature-card p, .product-info p, .cart-row p, .small-note { 
+    color: var(--muted); 
+}
+.eyebrow {
+    margin-bottom: 5px;
+    color: var(--accent-dark);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+
+/* 7. BUTTONS */
+.btn-main, .btn-outline-brown { 
+    padding: 10px 22px; 
+    border-radius: 25px; 
+}
+.btn-main {
+    background: var(--primary);
+    color: var(--white);
+    border: 2px solid var(--primary);
+    transition: 0.25s;
+}
+.btn-main:hover, .btn-main:focus {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: var(--white);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+.btn-outline-brown, .btn-filter { 
+    color: var(--primary); 
+    border: 1px solid var(--primary); 
+}
+.btn-filter { 
+    margin: 3px; 
+    border-radius: 20px; 
+}
+.btn-outline-brown:hover, .btn-outline-brown:focus, .btn-filter:hover, .btn-filter:focus, .btn-filter.active { 
+    background: var(--primary); 
+    color: var(--white); 
+}
+
+
+/* 8. BIGGER SCREENS */
+@media (min-width: 401px) {
+    .coffee-logo { 
+        transform: scale(0.7); 
+        margin-right: -45px; 
+    }
+    .navbar-brand { 
+        gap: 1rem !important; 
+    }
+}
+@media (min-width: 768px) {
+    .section-space { 
+        padding-block: 40px; 
+    }
+    .navbar-brand { 
+        font-size: 1.2rem; 
+    }
+    .footer-chain { 
+        grid-template-columns: repeat(3, 1fr); 
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    * { 
+        transition: none !important; 
+    }
+}
+
+
+/* 9. CARDS AND PANELS */
+.feature-card, .product-card, .filter-area, .contact-form, .contact-details, .cart-panel { 
+    background: var(--white); 
+    border-radius: 25px; 
+    box-shadow: var(--shadow); 
+}

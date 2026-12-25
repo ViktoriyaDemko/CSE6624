@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="La Crème: specialty coffee and fresh pastries near Kok-Tobe, Almaty.">
+    <title>La Crème | Coffee</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/menu.css">
+    <script src="../js/common.js" defer></script>
+    <script src="../js/menu.js" defer></script>
+</head>
+
+<body>
+<a class="skip-link visually-hidden-focusable" href="#main">Skip to main content</a>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+        <div class="container">
+            <div class="site-title"><a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <div class="coffee-logo" aria-hidden="true">
+                    <div class="cup"><div class="coffee"></div><div class="heart">♥</div></div>
+                    <div class="handle"></div>
+                </div>
+                <span>La Crème</span>
+            </a></div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="promodeals.html">Promo Deals</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html" aria-current="page">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span class="cart-count">0</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="container section-space" id="main">
+    <div class="page-heading">
+        <p class="eyebrow">Made with care</p>
+        <h1>Our menu</h1>
+    </div>
+
+    <div class="filter-area">
+        <label for="searchBox" class="form-label">Search the menu</label>
+        <input type="search" id="searchBox" class="form-control" placeholder="Search by name...">
+        <div class="filter-buttons mt-3" role="group" aria-label="Filter the menu by category">
+            <button type="button" class="btn btn-filter active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="btn btn-filter" data-filter="coffee" aria-pressed="false">Coffee</button>
+            <button type="button" class="btn btn-filter" data-filter="not-coffee" aria-pressed="false">Not coffee</button>
+            <button type="button" class="btn btn-filter" data-filter="tea" aria-pressed="false">Tea</button>
+            <button type="button" class="btn btn-filter" data-filter="cake" aria-pressed="false">Cake</button>
+            <button type="button" class="btn btn-filter" data-filter="sweet" aria-pressed="false">Sweet</button>
+            <button type="button" class="btn btn-filter" data-filter="pastry" aria-pressed="false">Pastry</button>
+        </div>
+    </div>
+
+    <section aria-labelledby="productsHeading">
+    <h2 class="visually-hidden" id="productsHeading">Menu items</h2>
+    <div class="row g-4 mt-2" id="productList">
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coffee" data-name="americano">
+            <article class="product-card">
+                <img class="product-photo" src="../images/coffe/c_Americano.jpeg" alt="Americano" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Americano</h3>
+                    <p>Espresso diluted with hot water for a milder taste.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 800</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="americano" data-name="Americano" data-price="800" aria-label="Add Americano to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coffee" data-name="cappuccino">
+            <article class="product-card">
+                <img class="product-photo" src="../images/coffe/c_Cappuccino.jpeg" alt="Cappuccino" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Cappuccino</h3>
+                    <p>Espresso with steamed milk and a soft layer of foam.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,000</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="cappuccino" data-name="Cappuccino" data-price="1000" 
+                        aria-label="Add Cappuccino to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coffee" data-name="latte">
+            <article class="product-card">
+                <img class="product-photo" src="../images/coffe/c_Latte.jpeg" alt="Latte" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Latte</h3>
+                    <p>A mellow espresso drink with plenty of steamed milk.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="latte" data-name="Latte" data-price="1200" aria-label="Add Latte to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coffee" data-name="espresso">
+            <article class="product-card">
+                <img class="product-photo" src="../images/coffe/c_Espresso.jpeg" alt="Espresso" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Espresso</h3>
+                    <p>Strong, concentrated coffee made by forcing steam through ground coffee beans.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="espresso" data-name="Espresso" data-price="1200" aria-label="Add Espresso to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coffee" data-name="flatwhite">
+            <article class="product-card">
+                <img class="product-photo" src="../images/coffe/c_FlatWhite.jpeg" alt="Flat White" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Flat White</h3>
+                    <p>Espresso with steamed milk and a light layer of microfoam.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,800</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="flatwhite" data-name="Flat White" data-price="1800" aria-label="Add Flat White to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coffee" data-name="mocha">
+            <article class="product-card">
+                <img class="product-photo" src="../images/coffe/c_Mocha.jpeg" alt="Mocha" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Mocha</h3>
+                    <p>Espresso with steamed milk and chocolate syrup.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,900</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="mocha" data-name="Mocha" data-price="1900" aria-label="Add Mocha to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coffee" data-name="raf">
+            <article class="product-card">
+                <img class="product-photo" src="../images/coffe/c_Raff.jpeg" alt="Raf" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Raf</h3>
+                    <p>Espresso steamed with cream and vanilla sugar.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,700</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="raf" data-name="Raf" data-price="1700" aria-label="Add Raf to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="not-coffee" data-name="strawberryhibiscuslemonade">
+            <article class="product-card">
+                <img class="product-photo" src="../images/notC/l_Strawberry-hibiscusLemonade.jpeg" alt="Strawberry-Hibiscus Lemonade" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Strawberry-Hibiscus Lemonade</h3>
+                    <p>Fresh strawberry, hibiscus, and lemon juice with a hint of mint.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,500</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="strawberryhibiscuslemonade" data-name="Strawberry-Hibiscus Lemonade" data-price="1500" aria-label="Add Strawberry-Hibiscus Lemonade to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="not-coffee" data-name="cocoa">
+            <article class="product-card">
+                <img class="product-photo" src="../images/notC/n_Cocoa.jpeg" alt="Cocoa" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Cocoa</h3>
+                    <p>Rich, creamy cocoa with milk.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,500</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="cocoa" data-name="Cocoa" data-price="1500" aria-label="Add Cocoa to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="not-coffee" data-name="matchacappuccino">
+            <article class="product-card">
+                <img class="product-photo" src="../images/notC/n_MatchaCapuccino.jpeg" alt="Matcha Cappuccino" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Matcha Cappuccino</h3>
+                    <p>A creamy blend of ceremonial-grade matcha and steamed milk.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="matchacappuccino" data-name="Matcha Cappuccino" data-price="1100" aria-label="Add Matcha Cappuccino to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="not-coffee" data-name="matchalatte">
+            <article class="product-card">
+                <img class="product-photo" src="../images/notC/n_MatchaLatte.jpeg" alt="Matcha Latte" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Matcha Latte</h3>
+                    <p>A smooth and creamy blend of ceremonial-grade matcha and steamed milk.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="matchalatte" data-name="Matcha Latte" data-price="1100" aria-label="Add Matcha Latte to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="not-coffee" data-name="orangejuice">
+            <article class="product-card">
+                <img class="product-photo" src="../images/notC/n_OrangeJuice.jpeg" alt="Orange Juice" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Orange Juice</h3>
+                    <p>A refreshing blend of fresh orange juice.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="orangejuice" data-name="Orange Juice" data-price="1100" aria-label="Add Orange Juice to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="not-coffee" data-name="babycocoa">
+            <article class="product-card">
+                <img class="product-photo" src="../images/notC/n-BabyCocoa.jpeg" alt="Baby Cocoa" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Baby Cocoa</h3>
+                    <p>A delightful and creamy chocolate drink, perfect for those who love a rich cocoa experience.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="babycocoa" data-name="Baby Cocoa" data-price="1100" aria-label="Add Baby Cocoa to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="earlgrey">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_EarlGrey.jpeg" alt="Earl Grey Tea" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Earl Grey</h3>
+                    <p>A classic black tea infused with bergamot oil, offering a distinctive citrus aroma.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="earlgrey" data-name="Earl Grey" data-price="1100" aria-label="Add Earl Grey to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="fujianblacktea">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_FujianBlackTea.jpeg" alt="Fujian Black Tea" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Fujian Black Tea</h3>
+                    <p>A robust and full-bodied black tea from the Fujian province, known for its smooth and malty flavor.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="fujianblacktea" data-name="Fujian Black Tea" data-price="1100" aria-label="Add Fujian Black Tea to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="gongtinpuer">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_GongTinPuer.jpeg" alt="Gong Tin Puer" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Gong Tin Puer</h3>
+                    <p>An aged and fermented tea with a rich, complex flavor profile.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="gongtinpuer" data-name="Gong Tin Puer" data-price="1100" aria-label="Add Gong Tin Puer to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="hodzicha">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_HodzichaTea.jpeg" alt="Hodzicha" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Hodzicha</h3>
+                    <p>Japanese roasted green tea with a warm, nutty flavor.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="hodzicha" data-name="Hodzicha" data-price="1100" aria-label="Add Hodzicha to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="karack">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_KarackTea.jpeg" alt="Karack" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Karack</h3>
+                    <p>Strong, sweet spiced milk tea popular in the Gulf.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="karack" data-name="Karack" data-price="1100" aria-label="Add Karack to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="oolong">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_Oolong.jpeg" alt="Oolong Tea" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Oolong</h3>
+                    <p>A traditional Chinese tea with a unique flavor profile that falls between green and black tea.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="oolong" data-name="Oolong" data-price="1100" aria-label="Add Oolong to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="roybush">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_RoybushTea.jpeg" alt="Roybush" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Roybush</h3>
+                    <p>A naturally caffeine-free South African herbal infusion.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="roybush" data-name="Roybush" data-price="1100" aria-label="Add Roybush to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="tea" data-name="tashkent">
+            <article class="product-card">
+                <img class="product-photo" src="../images/tea/t_TashkentTea.jpeg" alt="Tashkent" width="300" height="400" loading="lazy">
+                <div class="product-info">
+                    <h3>Tashkent Tea</h3>
+                    <p>A traditional Uzbek tea with a unique flavor profile.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,100</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="tashkent" data-name="Tashkent Tea" data-price="1100" aria-label="Add Tashkent Tea to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+
+                <div class="col-sm-6 col-lg-4 product-item" data-category="cake" data-name="chocolatecake">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/cake/d_ChocolateCake.jpeg" alt="Chocolate Cake" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>A moist cake with a decadent chocolate flavor.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,300</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="chocolatecake" data-name="Chocolate Cake" data-price="1300" aria-label="Add Chocolate Cake to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="cake" data-name="brownie">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/cake/d_Browni.jpeg" alt="Brownie" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Brownie</h3>
+                    <p>A fudgy chocolate brownie with a crispy edge.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="brownie" data-name="Brownie" data-price="1200" aria-label="Add Brownie to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="cake" data-name="potato">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/cake/d_PotatoCake.jpeg" alt="Potato Cake" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Potato Cake</h3>
+                    <p>A delicious cake made with mashed cake dough.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,500</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="potato" data-name="Potato Cake" data-price="1500" aria-label="Add Potato Cake to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="sweet" data-name="cheesecake">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/sweet/d_Cheesecakes.jpeg" alt="Cheesecake" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Cheesecake</h3>
+                    <p>A creamy dessert with a buttery crust.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,700</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="cheesecake" data-name="Cheesecake" data-price="1700" aria-label="Add Cheesecake to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="sweet" data-name="pancakewithchicken">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/sweet/d_PancakesWithChicken.jpeg" alt="Pancakes with Chicken" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Pancakes with Chicken</h3>
+                    <p>Fluffy pancakes served with tender chicken strips.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="pancakewithchicken" data-name="Pancakes with Chicken" data-price="1200" aria-label="Add Pancakes with Chicken to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="sweet" data-name="pancakewithmango">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/sweet/d_PancakesWithMango.jpeg" alt="Pancakes with Mango" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Pancakes with Mango</h3>
+                    <p>Fluffy pancakes topped with fresh mango slices.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="pancakewithmango" data-name="Pancakes with Mango" data-price="1200" aria-label="Add Pancakes with Mango to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="sweet" data-name="nutswithchocolate">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/sweet/d_NutsWithChocolate.jpeg" alt="Nuts with Chocolate" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Nuts with Chocolate</h3>
+                    <p>Roasted nuts coated in rich chocolate.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="nutswithchocolate" data-name="Nuts with Chocolate" data-price="1200" aria-label="Add Nuts with Chocolate to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="sweet" data-name="tubeofconcentratedmilk">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/sweet/d_TubeOfConsentratedMilk.jpeg" alt="Tube of Concentrated Milk" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Tube of Concentrated Milk</h3>
+                    <p>A convenient tube of rich concentrated milk.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="tubeofconcentratedmilk" data-name="Tube of Concentrated Milk" data-price="1200" aria-label="Add Tube of Concentrated Milk to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="sweet" data-name="chiapudding">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/sweet/d_ChiaPudding.jpeg" alt="Chia Pudding" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Chia Pudding</h3>
+                    <p>A delicious pudding made with chia seeds.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="chiapudding" data-name="Chia Pudding" data-price="1200" aria-label="Add Chia Pudding to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="pastry" data-name="paniniwithbeef">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/pastries/d_PaniniWithBeef.jpeg" alt="Panini with Beef" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Panini with Beef</h3>
+                    <p>A tasty panini filled with seasoned beef.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="paniniwithbeef" data-name="Panini with Beef" data-price="1200" aria-label="Add Panini with Beef to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="pastry" data-name="paniniwithchicken">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/pastries/d_PaniniWithChicken.jpeg" alt="Panini with Chicken" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Panini with Chicken</h3>
+                    <p>A delicious panini filled with tender chicken.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="paniniwithchicken" data-name="Panini with Chicken" data-price="1200" aria-label="Add Panini with Chicken to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="pastry" data-name="paniniwithturkey">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/pastries/d_PaniniWithTurkey.jpeg" alt="Panini with Turkey" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Panini with Turkey</h3>
+                    <p>A savory panini filled with tender turkey.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="paniniwithturkey" data-name="Panini with Turkey" data-price="1200" aria-label="Add Panini with Turkey to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 product-item" data-category="pastry" data-name="sandwichwithturkeyandberry">
+            <article class="product-card">
+                <img class="product-photo" src="../images/food/pastries/d_SandwichWithTurkeyAndBerry.jpeg" alt="Sandwich with Turkey and Berry" width="800" height="600" loading="lazy">
+                <div class="product-info">
+                    <h3>Sandwich with Turkey and Berry</h3>
+                    <p>A sandwich filled with tender turkey and berries.</p>
+                    <div class="product-bottom">
+                        <strong>₸ 1,200</strong>
+                        <button type="button" class="btn btn-main add-to-cart" data-id="sandwichwithturkeyandberry" data-name="Sandwich with Turkey and Berry" data-price="1200" aria-label="Add Sandwich with Turkey and Berry to cart">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    </section>
+
+    <p id="emptyMessage" class="empty-message" role="status" hidden>Nothing matches your search. Try a different name or choose All.</p>
+    <p id="cartMessage" class="success-message text-center" role="status" aria-live="polite"></p>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-chain">
+        <div>
+            <p><strong>Location:</strong> Near Kok-Tobe, Almaty, Kazakhstan</p>
+            <p><strong>Opening hours:</strong> Monday – Sunday: 08:00–22:00</p>
+        </div>
+        <div>
+            <p><strong>Instagram:</strong> @lacreme_almaty</p>
+            <p><strong>Email:</strong> lacreme@gmail.com</p>
+        </div>
+        <div>
+            <p><strong>Phone:</strong> +7 (701) 123-45-67</p>
+            <p>© 2026 La Crème · Almaty, Kazakhstan</p>
+        </div>
+    </div>
+    <p>CSE6624 | VIKTORIYA DEMKO | 070429651336 | Niche-1</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
