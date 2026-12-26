@@ -4,7 +4,7 @@ ID: 070429651336
 Group: CSE6624
 Niche: 1 - Specialty coffee cafe near Kok-Tobe
 Seed: Hue=21, Accent=65
-Watermark: CSE6624 | VIKTORIYA DEMKO | 070429651336 | Coffee near Kok-Tobe
+Watermark: CSE6624 | VIKTORIYA DEMKO | 070429651336 | Niche-1
 
 ## Seed
 Surname letter D, so L = 4. Accent = (21 + 40 + 4) mod 360 = 65.
@@ -29,7 +29,7 @@ Internet is needed for Bootstrap, the Google font and the QR library (CDN).
 - Seed colors as CSS variables, mobile-first CSS, Flexbox and Grid
 
 ## AI tools used
-AI helper used to review the code, fix bugs (QR code, search, email.js), rework the responsive CSS and Bootstap.
+AI helper used to fix bugs (QR code, search, email.js) and include Bootstap.
 
 ## Image sources
 `home.jpg` is used from open source.
